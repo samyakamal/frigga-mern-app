@@ -33,6 +33,7 @@ frigga-mern-app/
     ├── src/components/SearchFilters.jsx    # Search bar & dropdown filters
     ├── src/App.jsx                         # Main application layout & state
     └── src/App.css                         # Styling
+```
 Setup & Installation
 Clone the repository:
 
